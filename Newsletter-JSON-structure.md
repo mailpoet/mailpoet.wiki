@@ -203,3 +203,7 @@ ALC block actually relies on container block to display it's contents.
 When inserting selected posts via Posts block, those contents will leverage behavior of container block to replace the Posts block itself with those contents.
 
 Social icons block uses the same technique to display individual social icons.
+
+### Regular newsletter
+
+The wrapper is a vertical container. To it users may add layout blocks (which are horizontal containers with vertical containers for each column), to column containers users may add regular content blocks. And that is basically it.
