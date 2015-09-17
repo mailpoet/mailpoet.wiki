@@ -114,7 +114,7 @@ The resulting JSON would look like this:
 
 If you compare the horizontal version with the vertical version, you will notice that the only thing that has changed is the `orientation` attribute.
 So it's important to note, that the children do not care about their parents, nor do parents make any exceptions as to how children are rendered in any orientation.
-So essentially we're describing how child blocks will be displayed in one direction.
+So essentially we're describing how child blocks will be displayed in one direction. (Do you see any resemblance to [Android's LinearLayout?](http://developer.android.com/guide/topics/ui/layout/linear.html))
 
 ### Nested containers
 So far we've used simple text blocks in simple cases. However, instead of a text block we can add any type of a block into a container, including another container.
