@@ -4,28 +4,33 @@ This page will describe the basic idea of how newsletters are structured and how
 
 Newsletter information is stored in a JSON object. The object has these keys:
 
-- `data`: content blocks of the newsletter. Usually the value will be of a vertical root container.
-- `styles`: an object, describing global styles of a newsletter. Things like text sizes, colors, etc.
-- `newsletter_subject`: title of a newsletter
-- `newsletter_preheader`: preheader, visible in email clients on the same line as the subject, except this is a part of contents.
-- `newsletter`: ID of a newsletter.
+- `subject`: title of a newsletter
+- `preheader`: preheader, visible in email clients on the same line as the subject, except this is a part of contents.
+- `id`: ID of a newsletter.
+- `body`: JSON of newsletter contents
+
+Contents of `body`:
+- `content`: content blocks of the newsletter. Usually the value will be of a vertical root container.
+- `globalStyles`: an object, describing global styles of a newsletter. Things like text sizes, colors, etc.
 
 Sample JSON:
 ```
 {
-  data: { type: 'container', ... },
-  styles: { text: { ... }, ... },
-  newsletter_subject: 'My first newsletter',
-  newsletter_preheader: 'Thanks for buying xxxx!'
-  newsletter: 15,
+  body: {
+    body: { type: 'container', ... },
+    globalStyles: { text: { ... }, ... },
+  }
+  subject: 'My first newsletter',
+  preheader: 'Thanks for buying xxxx!'
+  id: 15,
 }
 ```
 
-## Styles
+## Global styles
 
-Let's take a look at `styles` field next, because it's pretty simple.
+Let's take a look at `globalStyles` field next, because it's pretty simple.
 
-`styles` is a JSON object, that contains global newsletter styles.
+`globalStyles` is a JSON object, that contains global newsletter styles.
 These styles are simply base styles and may be overridden at individual block level.
 At this time this is the information contained within:
 
