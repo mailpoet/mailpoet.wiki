@@ -3,13 +3,10 @@ Implemented calls:
 - [Fetch post types](#fetch-post-types)
 - [Fetch taxonomies of a post type](#fetch-taxonomies)
 - [Fetch terms of a list of taxonomies](#fetch-terms)
-
-Calls yet to be implemented:
-
 - [Fetch posts](#posts)
 - [Fetch a list of posts in editor format](#automated-latest-content)
 - [Save newsletter](#save)
-- [Preview newsletter](#preview)
+- [Preview newsletter in browser](#preview)
 
 
 ### Fetch post types
@@ -36,14 +33,14 @@ A hash from Wordpress call `get_object_taxonomies(postType, 'objects')`
 #### Results:
 A hash from Wordpress call `get_terms(...)`
 
-### Posts
+### Get Posts
 
 This is intended for "Posts" block, to get a list of posts that can be inserted.
 
 #### Parameters:
 - `amount`: amount of posts per page
 - `contentType`: a Wordpress post type (e.g. `page`, `post`, `mailpoet_page`, etc.)
-- `post_status`: status of a post (e.g. `published`, `draft`, etc.)
+- `postStatus`: status of a post (e.g. `published`, `draft`, etc.)
 - `order`: order of posts by date. `newest` or `oldest`
 - `search`: search term
 - `terms`: an array of terms (from `search_terms.php`) to search by.
@@ -68,26 +65,23 @@ Saves newsletter information to the database.
 
 #### Parameters:
 
-- `data`: a JSON object with newsletter content information
-- `styles`: a JSON object with newsletter styles information
-- `newsletter_subject`: newsletter title
-- `newsletter_preheader`: newsletter preheader
-- `newsletter`: newsletter id
+- `body`: a JSON object of newsletter contents
+  + `content`: a JSON object with newsletter content information
+  + `globalStyles`: a JSON object with newsletter styles information
+- `subject`: newsletter title
+- `preheader`: newsletter preheader
+- `id`: newsletter id
 
 #### Returns:
-A hash with keys:
-- `success`: `true`|`false`
-- `time`: a time string (in Wordpress time format) of when save happened
+`true` or `false`
 
-
-### Preview
+### Preview in browser
 Sends a preview of the newsletter to a specific email.
 
 #### Parameters:
-- `newsletter` - newsletter id
-- `from_name`
-- `from_email`
-- `to_email` - where to send preview
+- `body`: a JSON string of newsletter contents
 
 #### Returns:
-`success: true` or `error: 'error message'`
+A JSON object:
+
+- `rendered_body`: a string with HTML newsletter
