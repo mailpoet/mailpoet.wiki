@@ -1,6 +1,6 @@
 Phoenix 0.1 Roadmap.
 
-Feature | Week
+Feature | Slot
 --------|-----
 Subscribers import/export | week 1
 Newsletter types | week 1
