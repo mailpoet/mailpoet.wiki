@@ -1,4 +1,4 @@
-Phoenix 0.0.1 Roadmap.
+Phoenix 0.1.0 Roadmap.
 
 Feature | Slot
 --------|-----
