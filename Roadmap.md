@@ -4,9 +4,9 @@ Feature | Slot
 --------|-----
 ~~Newsletter types~~ | week 1
 ~~Listings fixes~~ | week 1
-Form editor | week 2
+~~Form editor~~ | week 2
+~~Newsletter templates import/export~~ | week 2
 Subscribers import/export | week 2
-Newsletter templates import/export | week 2
 Queue | week 3
 WordPress Users list | week 3
 Welcome page | week 3
