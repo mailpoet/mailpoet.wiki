@@ -18,4 +18,4 @@ Review and bug fix | week 5
 Install/Delete/Upgrade DB. | week 5
 Stats page | bonus
 Single newstter stats | bonus
-Bounce plugin side | bonus
+Bounce APIs | bonus
