@@ -7,7 +7,7 @@ Feature | Slot
 ~~Form editor~~ | week 2
 ~~Newsletter templates import/export~~ | week 2
 Subscribers import/export | week 2
-Queue | week 3
+Queue/Cron | week 3
 WordPress Users list | week 3
 Welcome page | week 3
 MixPanel tracking | week 3
