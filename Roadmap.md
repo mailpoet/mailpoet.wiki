@@ -16,6 +16,7 @@ New rendering template | week 4
 Final integration tests | week 4
 Review and bug fix | week 5
 Install/Delete/Upgrade DB. | week 5
-Stats page | bonus
-Single newstter stats | bonus
-Bounce APIs | bonus
+Translations |
+Stats page |
+Single newstter stats |
+Bounce APIs |
