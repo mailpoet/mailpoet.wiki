@@ -7,11 +7,11 @@ Feature | Slot
 ~~Form editor~~ | week 2
 ~~Newsletter templates import/export~~ | week 2
 Subscribers import/export | week 2
-Queue/Cron | week 3
-WordPress Users list | week 3
 Welcome page | week 3
 MixPanel tracking | week 3
-Live feedback (Beacon by Helpscout) | week 4
+Live feedback (Beacon by Helpscout) | week 3
+WordPress Users list | week 3
+Queue/Cron | week 4
 New rendering template | week 4
 Final integration tests | week 4
 Review and bug fix | week 5
