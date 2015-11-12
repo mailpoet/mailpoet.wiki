@@ -6,7 +6,7 @@ Feature | Slot
 ~~Listings fixes~~ | week 1
 ~~Form editor~~ | week 2
 ~~Newsletter templates import/export~~ | week 2
-Subscribers import/export | week 2
+Subscribers import/export | week 3
 Welcome page | week 3
 MixPanel tracking | week 3
 Live feedback (Beacon by Helpscout) | week 3
