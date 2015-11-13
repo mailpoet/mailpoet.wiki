@@ -6,16 +6,18 @@ Feature | Slot
 ~~Listings fixes~~ | week 1
 ~~Form editor~~ | week 2
 ~~Newsletter templates import/export~~ | week 2
-Subscribers import/export | week 2
-Queue/Cron | week 3
-WordPress Users list | week 3
-Welcome page | week 3
-MixPanel tracking | week 3
-Live feedback (Beacon by Helpscout) | week 4
+~~Subscribers import/export~~ | week 3
+~~Welcome page~~ | week 3
+~~MixPanel tracking~~ | week 3
+~~Live feedback (Beacon by Helpscout)~~ | week 3
+Queue/Cron | week 4
+WordPress Users list | week 4
 New rendering template | week 4
-Final integration tests | week 4
-Review and bug fix | week 5
 Install/Delete/Upgrade DB. | week 5
+Welcome page redirect | week 5
+Final integration tests | week 5
+Review and bug fix | week 6
+Refactoring | week 6
 Stats page | bonus
 Single newstter stats | bonus
 Bounce APIs | bonus
