@@ -21,5 +21,5 @@ Refactoring | week 6
 ---|
 Translations |
 Stats page |
-Single newstter stats |
+Single newsletter stats |
 Bounce APIs |
