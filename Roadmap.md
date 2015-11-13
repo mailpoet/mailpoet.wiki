@@ -18,6 +18,8 @@ Welcome page redirect | week 5
 Final integration tests | week 5
 Review and bug fix | week 6
 Refactoring | week 6
-Stats page | bonus
-Single newstter stats | bonus
-Bounce APIs | bonus
+---|
+Translations |
+Stats page |
+Single newstter stats |
+Bounce APIs |
