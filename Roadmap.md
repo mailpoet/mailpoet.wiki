@@ -19,7 +19,7 @@ Final integration tests | week 5
 Review and bug fix | week 6
 Refactoring | week 6
 ---|
-Translations |
+JS Translations |
 Stats page |
 Single newsletter stats |
 Bounce APIs |
