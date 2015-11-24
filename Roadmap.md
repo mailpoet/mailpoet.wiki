@@ -23,3 +23,4 @@ JS Translations |
 Stats page |
 Single newsletter stats |
 Bounce APIs |
+Onboarding class |
