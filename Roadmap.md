@@ -11,13 +11,13 @@ Feature | Slot
 ~~MixPanel tracking~~ | week 3
 ~~Live feedback (Beacon by Helpscout)~~ | week 3
 ~~Welcome page redirect~~ | week 4
-Queue/Cron | week 5
-WordPress Users list | week 5
-New rendering template | week 5
+~~WordPress Users list | week 5~~
+Queue/Cron | week 6
+New rendering template | week 6
 Install/Delete/Upgrade DB. | week 6
-Final integration tests | week 6
-Review and bug fix | week 6
-Refactoring | week 6
+Final integration tests | week 7
+Review and bug fix | week 7
+Refactoring | week 7
 ---|
 JS Translations |
 Stats page |
