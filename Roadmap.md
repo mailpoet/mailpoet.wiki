@@ -12,9 +12,9 @@ Feature | Slot
 ~~Live feedback (Beacon by Helpscout)~~ | week 3
 ~~Welcome page redirect~~ | week 4
 ~~WordPress Users list~~ | week 5
-Queue/Cron | week 6
-New rendering template | week 6
-Install/Delete/Upgrade DB. | week 6
+~~Queue/Cron~~ | week 6
+New rendering template | week 7
+Install/Delete/Upgrade DB. | week 7
 Final integration tests | week 7
 Review and bug fix | week 7
 Refactoring | week 7
