@@ -19,6 +19,7 @@ Final integration tests | week 7
 Review and bug fix | week 7
 Refactoring | week 7
 ---|
+Send automatic newsletters |
 JS Translations |
 Stats page |
 Single newsletter stats |
