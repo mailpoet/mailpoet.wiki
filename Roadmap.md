@@ -13,11 +13,9 @@ Feature | Slot
 ~~Welcome page redirect~~ | week 4
 ~~WordPress Users list~~ | week 5
 ~~Queue/Cron~~ | week 6
-New rendering template | week 7
-Install/Delete/Upgrade DB. | week 7
-Final integration tests | week 7
-Review and bug fix | week 7
-Refactoring | week 7
+New rendering template |
+Install/Delete/Upgrade DB. |
+Acceptance tests 100% |
 ---|
 Send automatic newsletters |
 JS Translations |
