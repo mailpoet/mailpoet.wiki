@@ -1,2 +1,2 @@
-**ISSUES**
-- if you manually remove all mailpoet tables when the plugin is activated. It will throw a fatal error.
+Dealing with Line Endings:
+- https://help.github.com/articles/dealing-with-line-endings/
