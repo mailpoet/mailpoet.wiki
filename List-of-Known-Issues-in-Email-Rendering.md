@@ -24,7 +24,7 @@ Below are known issues with the rendering of templates.
 **Possible solution:** Add top or bottom margin of 20px between multiple columns for mobile only?
 
 
-4. Social icons: no padding or margins between icons in several email clients: 
+**4. Social icons: no padding or margins between icons in several email clients**
 
 ![s](http://d.pr/i/14SBj+)
 
@@ -39,19 +39,21 @@ https://litmus.com/checklist/tests/2444990#outlookcom
 
 **Solution:** no easy fix for this one apparently. Possibly modify the PNGs to add invisble pixel left and right of each icon.
 
-5. footer widget > "Add your postal address here!" is rendered in bold in both browser and email clients with the tags `<b>...</b>`. The editor doesn't show it in bold. [See screenshot.](http://d.pr/i/M5Nk+)
+**5. footer widget > "Add your postal address here!" is rendered in bold in both browser and email clients with the tags `<b>...</b>`.**
 
-6. Nested lists in tinyMCE: our editor doesn't display them, but all email clients do: 
+The editor doesn't show it in bold. [See screenshot.](http://d.pr/i/M5Nk+)
+
+**6. Nested lists: our editor doesn't display them, but all email clients do** 
 
 ![s](http://d.pr/i/1bHUn+)
 
 **Solution**: display nested list in our Editor.
 
-7. Line-height for H2 and H3: margin at the top of these headers are currently too tight: 
+**7. Line-height for H2 and H3: margin at the top of these headers are currently too tight**
 
 ![s](http://d.pr/i/10vzq+ Make the top-margin the same as the current bottom-margin.)
 
-8. Yahoo: it has 2 issues with width of newsletter:
+**8. Yahoo: it has 2 issues with width of newsletter:**
 
 A. It displays the newsletter as 100% full width of the viewport, and not 660px
 B. The images are also stretched. Might be a after effect of A.
