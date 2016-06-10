@@ -1,0 +1,61 @@
+Below are known issues with the rendering of templates.
+
+1. [NO FIX] Buttons with the label on 2 lines or more are vertically collapsed to 1 line in Outlook 2013 and 2016 on Win 7: 
+
+![s](http://d.pr/i/LwF3+)
+
+[Link to Litmus.](https://litmus.com/checklist/tests/2442568#ol2013)
+
+**Solution:** make labels on a single line.
+
+2. [NO FIX] Gmail App doesn't remove the padding for 2 and 3 columns resulting in extra padding because the client doesn't support media queries.
+
+![s](http://d.pr/i/17RnG+)
+
+[Link to Litmus](https://litmus.com/checklist/tests/2461250#androidgmailapp)
+
+**Solution:** don't use multiple columns if Gmail App is really important you!
+
+3. Vertical space between multiple columns in mobile is not existent:
+
+![s](http://d.pr/i/11Q6F+) 
+
+**Possible solution:** Add top or bottom margin of 20px between multiple columns for mobile only?
+
+
+4. Social icons: no padding or margins between icons in several email clients: 
+
+![s](http://d.pr/i/14SBj+)
+
+List of email clients with this issue:
+
+https://litmus.com/checklist/tests/2444990#ffgmailnew
+https://litmus.com/checklist/tests/2444990#ol2013dpi120
+https://litmus.com/checklist/tests/2444990#ol2016
+https://litmus.com/checklist/tests/2444990#androidgmailapp
+https://litmus.com/checklist/tests/2444990#gmailnew
+https://litmus.com/checklist/tests/2444990#outlookcom
+
+**Solution:** no easy fix for this one apparently. Possibly modify the PNGs to add invisble pixel left and right of each icon.
+
+5. footer widget > "Add your postal address here!" is rendered in bold in both browser and email clients with the tags `<b>...</b>`. The editor doesn't show it in bold. [See screenshot.](http://d.pr/i/M5Nk+)
+
+6. Nested lists in tinyMCE: our editor doesn't display them, but all email clients do: 
+
+![s](http://d.pr/i/1bHUn+)
+
+**Solution**: display nested list in our Editor.
+
+7. Line-height for H2 and H3: margin at the top of these headers are currently too tight: 
+
+![s](http://d.pr/i/10vzq+ Make the top-margin the same as the current bottom-margin.)
+
+8. Yahoo: it has 2 issues with width of newsletter:
+
+A. It displays the newsletter as 100% full width of the viewport, and not 660px
+B. The images are also stretched. Might be a after effect of A.
+
+Link: https://litmus.com/checklist/tests/2462606#chromeyahoo
+Link to 3 columns: https://litmus.com/checklist/tests/2461250#chromeyahoo
+
+**Solution:** this is a new issue! Possible solution in the [Litmus forums.](https://litmus.com/community/discussions/5336-yahoo-mail-update-potentially-breaks-hybrid-emails)
