@@ -37,11 +37,13 @@ https://litmus.com/checklist/tests/2444990#androidgmailapp
 https://litmus.com/checklist/tests/2444990#gmailnew
 https://litmus.com/checklist/tests/2444990#outlookcom
 
-**Solution:** no easy fix for this one apparently. Possibly modify the PNGs to add invisble pixel left and right of each icon.
+**Solution:** no easy fix for this one apparently. Possibly modify the PNGs to add invisible pixel left and right of each icon.
 
 **5. footer widget > "Add your postal address here!" is rendered in bold in both browser and email clients with the tags `<b>...</b>`.**
 
 The editor doesn't show it in bold. [See screenshot.](http://d.pr/i/M5Nk+)
+
+**Solution:** it's a bug, it can wait.
 
 **6. Nested lists: our editor doesn't display them, but all email clients do** 
 
