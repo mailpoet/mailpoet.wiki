@@ -51,7 +51,9 @@ The editor doesn't show it in bold. [See screenshot.](http://d.pr/i/M5Nk+)
 
 **7. Line-height for H2 and H3: margin at the top of these headers are currently too tight**
 
-![s](http://d.pr/i/10vzq+ Make the top-margin the same as the current bottom-margin.)
+![s](http://d.pr/i/10vzq+) 
+
+**Solution:** Make the top-margin the same as the current bottom-margin.
 
 **8. Yahoo: it has 2 issues with width of newsletter:**
 
