@@ -1,6 +1,6 @@
 Below are known issues with the rendering of templates.
 
-- 1. [NO FIX] Buttons with the label on 2 lines or more are vertically collapsed to 1 line in Outlook 2013 and 2016 on Win 7: 
+### 1. [NO FIX] Buttons with the label on 2 lines or more are vertically collapsed to 1 line in Outlook 2013 and 2016 on Win 7: 
 
 ![s](http://d.pr/i/LwF3+)
 
