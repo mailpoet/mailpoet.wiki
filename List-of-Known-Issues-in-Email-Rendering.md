@@ -53,7 +53,7 @@ The editor doesn't show it in bold. [See screenshot.](http://d.pr/i/M5Nk+)
 
 ![s](http://d.pr/i/10vzq+) 
 
-**Solution:** Make the top-margin the same as the current bottom-margin.
+**Solution:** tell the user to simply add a new line. Otherwise, make the top-margin for H2 and H3 the same as the current bottom-margin.
 
 **8. Yahoo: it has 2 issues with width of newsletter:**
 
@@ -63,4 +63,4 @@ B. The images are also stretched. Might be a after effect of A.
 Link: https://litmus.com/checklist/tests/2462606#chromeyahoo
 Link to 3 columns: https://litmus.com/checklist/tests/2461250#chromeyahoo
 
-**Solution:** this is a new issue! Possible solution in the [Litmus forums.](https://litmus.com/community/discussions/5336-yahoo-mail-update-potentially-breaks-hybrid-emails)
+**Solution:** this is a new issue! Possible solution in the [Litmus forums.](https://litmus.com/community/discussions/5336-yahoo-mail-update-potentially-breaks-hybrid-emails). Standby...
