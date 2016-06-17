@@ -73,4 +73,4 @@ Using tinyMCE to change the color of links works in the editor but doesn't rende
 
 ![s](http://d.pr/i/kCet+)
 
-**Solution**: if users need links in more than 1 color, ask them to use buttons instead. 
+**Solution**: if users need links in more than 1 color, ask them to use header, footers or buttons instead. 
