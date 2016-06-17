@@ -77,6 +77,6 @@ In browser, the colors of the links are always the one set in the Styles tab:
 
 **Solution**: if users need links in more than 1 color, ask them to use header, footers or buttons instead.
 
-**10. [NO FIX] Outlook: some of in that variety (2013, 2016 on win 7) don't like short buttons**
+**10. [NO FIX] Outlook: some of its varieties (2013, 2016 on win 7) don't like short buttons**
 
 ![a](http://d.pr/i/1eLS9+)
