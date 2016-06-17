@@ -71,6 +71,6 @@ Link to 3 columns: https://litmus.com/checklist/tests/2461250#chromeyahoo
 
 Using tinyMCE to change the color of links works in the editor but doesn't render in browser or email clients.
 
-![s](http://d.pr/i/kCet)
+![s](http://d.pr/i/kCet+)
 
 **Solution**: if users need links in more than 1 color, ask them to use buttons instead. 
