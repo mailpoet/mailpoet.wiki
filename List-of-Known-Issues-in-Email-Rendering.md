@@ -66,3 +66,11 @@ Link: https://litmus.com/checklist/tests/2462606#chromeyahoo
 Link to 3 columns: https://litmus.com/checklist/tests/2461250#chromeyahoo
 
 **Solution:** this is a new issue! Possible solution in the [Litmus forums.](https://litmus.com/community/discussions/5336-yahoo-mail-update-potentially-breaks-hybrid-emails). Standby...
+
+**9. Custom color for links doesn't render**
+
+Using tinyMCE to change the color of links works in the editor but doesn't render in browser or email clients.
+
+![s](http://d.pr/i/kCet)
+
+**Solution**: if users need links in more than 1 color, ask them to use buttons instead. 
