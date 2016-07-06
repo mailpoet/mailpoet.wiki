@@ -19,7 +19,9 @@ Below are known issues with the rendering of templates.
 
 **3. Vertical space between multiple columns in mobile is not existent**
 
-![s](http://d.pr/i/11Q6F+) 
+![s](http://d.pr/i/HW9u+)
+
+[Another example.](http://d.pr/i/11Q6F+) 
 
 **Possible solution:** Add top or bottom margin of 20px between multiple columns for mobile only?
 
