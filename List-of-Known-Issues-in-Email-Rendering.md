@@ -61,6 +61,8 @@ The editor doesn't show it in bold. [See screenshot.](http://d.pr/i/M5Nk+)
 
 **8. Yahoo: it has 2 issues with width of newsletter:**
 
+Update 2016-07-08: these issues have been resolved by Yahoo.
+
 A. It displays the newsletter as 100% full width of the viewport, and not 660px
 B. The images are also stretched. Might be a after effect of A.
 
