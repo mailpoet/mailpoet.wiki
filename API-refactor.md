@@ -1,86 +1,86 @@
 ### Router\AutomatedLatestContent.php
-- getPostTypes()
+- `getPostTypes()`
 -> array()
 
-- getTaxonomies($args)
+- `getTaxonomies($args)`
 -> array()
 
-- getTerms($args)
+- `getTerms($args)`
 -> array()
 
-- getPosts($args)
+- `getPosts($args)`
 -> array()
 
-- getTransformedPosts($args)
+- `getTransformedPosts($args)`
 -> array()
 
-- getBulkTransformedPosts($args)
+- `getBulkTransformedPosts($args)`
 -> array()
 
 
 ### Router\Cron.php
-- start()
+- `start()`
 -> array(
     'result' => bool
     'errors' => array()
     'message' => string
   )
 
-- stop()
+- `stop()`
 -> array('result' => bool)
 
-- getStatus()
+- `getStatus()`
 -> mixed (array representation of $daemon->value or false)
 
 ### Router\CustomFields.php
-- getAll()
+- `getAll()`
 -> array()
 
-- delete($id)
+- `delete($id)`
 -> array(
     'result' => bool
     'field' => array()
   )
 
-- save($data = array())
+- `save($data = array())`
 -> array(
     'result' => bool
     'errors' => array()
     'field' => array()
   )
 
-- get($id)
+- `get($id)`
 -> mixed (array representation of custom field or false)
 
 ### Router\Forms.php
 
-- get($id = false)
+- `get($id = false)`
 -> mixed (array() or false)
 
-- listing($data = array())
+- `listing($data = array())`
 -> array() (listing_data)
 
-- create()
+- `create()`
 -> array(
     'result' => bool,
     'errors' => array(),
     'form_id' => int
   )
 
-- save($data = array())
+- `save($data = array())`
 -> array(
     'result' => bool,
     'errors' => array(),
     'form_id' => int
   )
 
-- previewEditor($data = array())
+- `previewEditor($data = array())`
 -> array(
     'html' => string
     'css' => string
   )
 
-- exportsEditor($id)
+- `exportsEditor($id)`
 -> mixed (false or
     array(
       'html' => string
@@ -90,24 +90,24 @@
     )
   ))
 
-- saveEditor($data = array())
+- `saveEditor($data = array())`
 -> mixed (false or
     'result' => bool
     'is_widget' => bool
     'errors' => array()
   )
 
-- restore($id)
+- `restore($id)`
 -> bool
 
-- trash($id)
+- `trash($id)`
 -> bool
 
-- delete($id)
+- `delete($id)`
 -> mixed (false or int)
 
-- duplicate($id)
+- `duplicate($id)`
 -> mixed (false or array)
 
-- bulkAction($data = array())
+- `bulkAction($data = array())`
 -> mixed (determined by the called model's bulk action)
