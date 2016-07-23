@@ -21,7 +21,7 @@ Below are known issues with the rendering of templates.
 
 ![s](http://d.pr/i/HW9u+)
 
-[Another example.](http://d.pr/i/11Q6F+) 
+[Another example.](http://d.pr/i/11Q6F+). [And another.](http://d.pr/i/1b5Rk+) 
 
 **Possible solution:** Add top or bottom margin of 20px between multiple columns for mobile only?
 
