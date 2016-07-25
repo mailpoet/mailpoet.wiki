@@ -1,3 +1,5 @@
+# Routers methods & current response
+
 ### Router\AutomatedLatestContent.php
 - `getPostTypes()`
 --> array()
@@ -230,6 +232,36 @@
 --> bool
 
 ### Router\Segments.php
+- `get($id = false)`
+--> array() or false
+
+- `listing($data = array())`
+--> array() (listing_data)
+
+- `save($data = array())`
+--> array(
+      'result' => bool
+      'errors' => array()
+    )
+
+- `restore($id)`
+--> bool
+
+- `trash($id)`
+--> bool
+
+- `delete($id)`
+--> 1 (success) or false
+
+- `duplicate($id)`
+--> array() or false
+
+- `synchronize()`
+--> bool
+
+- `bulkAction($data = array())`
+--> mixed (determined by the called model's bulk action)
+
 ### Router\SendingQueue.php
 - `add($data)`
 --> array(
@@ -282,7 +314,7 @@
       'errors' => array()
       'page' => string (url)
     )
-    
+
 - `restore($id)`
 --> bool
 
