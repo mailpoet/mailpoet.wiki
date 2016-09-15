@@ -11,6 +11,8 @@ Below are known issues with the rendering of templates.
 
 **2. [NO FIX] Gmail App doesn't remove the horizontal padding for 2 and 3 columns resulting in extra padding because the client doesn't support media queries**
 
+UPDATE: as of September 2016, media queries are supported in Gmail!
+
 ![s](http://d.pr/i/17RnG+)
 
 [Link to Litmus](https://litmus.com/checklist/tests/2461250#androidgmailapp)
