@@ -3,7 +3,6 @@ These are the steps needed to prepare and publish a new release of MailPoet.
 1. Ensure all issues have been merged into `master` branch and all tests pass;
 2. Update release version in `/mailpoet.php` and `readme.txt`;
 3. Update list of changes in changelogs:
-  - `views/update.html`
   - `readme.txt`
 4. Run `./build.sh` script to build the release, this will generate a `/mailpoet.zip` distributable archive;
 5. Install this distributable on a test machine (e.g. our Vagrant test VM) and ensure features are working properly;
