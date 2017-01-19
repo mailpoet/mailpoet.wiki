@@ -25,3 +25,5 @@
 3. Commit and push your changes onto the master branch.
 4. Go to http://packager.mailpoet.com/ and click on the "Package" button below "Premium" > "Master".
 5. In order to make the new version publicly available, look under "Premium" > "Public", you should see the current version highlighted in green. Click on the new version, it should show a warning, confirm and voilà! 
+
+If the changelog on the WP repo fails to update, make a dummy commit using the following command: `svnmucc propset dummy_prop 0 -m "increases revision" https://plugins.svn.wordpress.org/wysija-newsletters`
