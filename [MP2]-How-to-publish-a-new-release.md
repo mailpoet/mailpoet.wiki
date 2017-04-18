@@ -26,3 +26,16 @@
 3. Commit and push your changes onto the master branch.
 4. Go to http://packager.mailpoet.com/ and click on the "Package" button below "Premium" > "Master".
 5. In order to make the new version publicly available, look under "Premium" > "Public", you should see the current version highlighted in green. Click on the new version, it should show a warning, confirm and voilà! 
+
+---
+## SNV tips
+
+To speed up publishing the plugin on the repo, you may wish to use the following SVN workflow:
+
+1. Checkout the repo: `svn co https://plugins.svn.wordpress.org/wysija-newsletters -N .`
+2. Checkout the trunk: `svn up trunk`
+3. Unzip the packaged release into the trunk folder
+4. Commit and push changes: `svn ci -m "release 2.x.x"`
+5. Tag the release: `svn copy https://plugins.svn.wordpress.org/wysija-newsletters/trunk https://plugins.svn.wordpress.org/wysija-newsletters/tags/2.x.x -m "tagging 2.x.x"
+
+P.S. Don't forget to replace `2.x.x` with the proper release version.
