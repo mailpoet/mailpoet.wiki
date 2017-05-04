@@ -110,3 +110,6 @@ After:
 <a href="#" target="_blank" style="color:#000000 !important; display:inline-block; text-decoration:none;"><span style="color:#000000;font-family:Helvetica, Arial, sans-serif; "><strong>FIND OUT MORE</strong><img src="images/cta-arrow.gif" width="14" height="11" border="0" alt="" style="margin-bottom:-1px;" /></span></a>
 </td>
 ```
+
+**12. Buttons displayed beneath a text box in the editor will not display immediately below them, if multiple columns are used**
+https://files.slack.com/files-tmb/T02AL75TW-F564MG2CQ-b15748642e/image_960.png
