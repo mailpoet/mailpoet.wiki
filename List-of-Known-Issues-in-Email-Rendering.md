@@ -86,3 +86,27 @@ In browser, the colors of the links are always the one set in the Styles tab:
 **10. [NO FIX] Outlook: some of its varieties (2013, 2016 on win 7) don't like short buttons**
 
 ![a](http://d.pr/i/1eLS9+)
+
+**11. Outlook 2016 displays horizontal lines in some blocks**
+
+![a](http://i.imgur.com/uA0e8AE.jpg)
+
+Relevant discussion on Litmus: https://litmus.com/community/discussions/4990-outlook-2016-1px-horizontal-lines-showing-up-in-the-body
+
+Moving block text style outside of `td` into a separate `span` seems to help according to my tests, but I have not pursued this further.
+
+Before:
+
+```
+<td width="225" align="center" valign="middle" style="color:#000000; font-family:Helvetica, Arial, sans-serif; font-size:11px; line-height:13px; padding-top:17px; padding-bottom:14px;">
+<a href="#" target="_blank" style="color:#000000 !important; display:inline-block; text-decoration:none;"><span style="color:#000000"><strong>FIND OUT MORE</strong><img src="images/cta-arrow.gif" width="14" height="11" border="0" alt="" style="margin-bottom:-1px;" /></span></a>
+</td>
+```
+
+After:
+
+```
+<td width="225" align="center" valign="middle" style="color:#000000;font-size:11px; line-height:13px; padding-top:17px; padding-bottom:14px;">
+<a href="#" target="_blank" style="color:#000000 !important; display:inline-block; text-decoration:none;"><span style="color:#000000;font-family:Helvetica, Arial, sans-serif; "><strong>FIND OUT MORE</strong><img src="images/cta-arrow.gif" width="14" height="11" border="0" alt="" style="margin-bottom:-1px;" /></span></a>
+</td>
+```
