@@ -1,4 +1,4 @@
-## This page is now update [here in Confluence](https://mailpoet.atlassian.net/wiki/display/MAILPOET/List+of+Known+Issues+in+Email+Rendering).
+## This page is now updated [here in Confluence](https://mailpoet.atlassian.net/wiki/display/MAILPOET/List+of+Known+Issues+in+Email+Rendering).
 
 Below are known issues with the rendering of templates.
 
