@@ -1,3 +1,5 @@
+## This page is now update [here in Confluence](https://mailpoet.atlassian.net/wiki/display/MAILPOET/List+of+Known+Issues+in+Email+Rendering).
+
 Below are known issues with the rendering of templates.
 
 **1. [NO FIX] Buttons with the label on 2 lines or more are vertically collapsed to 1 line in Outlook 2013 and 2016 on Win 7**
