@@ -35,8 +35,8 @@ To speed up publishing the plugin on the repo, you may wish to use the following
 1. Checkout the repo: `svn co https://plugins.svn.wordpress.org/wysija-newsletters -N .`
 2. Checkout the trunk: `svn up trunk`
 3. Unzip the packaged release into the trunk folder
-3.1 Add new files: `svn add --force * --auto-props --parents --depth infinity -q`
-4. Commit and push changes: `svn ci -m "release 2.x.x"`
-5. Tag the release: `svn copy https://plugins.svn.wordpress.org/wysija-newsletters/trunk https://plugins.svn.wordpress.org/wysija-newsletters/tags/2.x.x -m "tagging 2.x.x"`
+4. Add new files: `svn add --force * --auto-props --parents --depth infinity -q`
+5. Commit and push changes: `svn ci -m "release 2.x.x"`
+6. Tag the release: `svn copy https://plugins.svn.wordpress.org/wysija-newsletters/trunk https://plugins.svn.wordpress.org/wysija-newsletters/tags/2.x.x -m "tagging 2.x.x"`
 
 P.S. Don't forget to replace `2.x.x` with the proper release version.
