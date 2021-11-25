@@ -16,10 +16,10 @@ These flows will continually evolve as the plugin develops with flows updated, a
 | Emails      | Post Notifications  | Sent when there are new posts, medias, pages…                                   |
 | Emails      | Post Notifications  | Not sent when it is inactive                                                    |
 | Emails      | Post Notifications  | Proper calculation of the statistics about clicked, opened, unsubscribed…       |
-| Emails      | Re-Engagement Email | Sent after a number of weeks/months of inactivity                               |
-| Emails      | Re-Engagement Email | Ensure the confirmation link tracks the last known engagement                   |
-| Emails      | Re-Engagement Email | Not sent when it is inactive                                                    |
-| Emails      | Re-Engagement Email | Proper calculation of the statistics about clicked, opened, unsubscribed…       |
+| Emails      | Re-Engagements      | Sent after a number of weeks/months of inactivity                               |
+| Emails      | Re-Engagements      | Ensure the confirmation link tracks the last known engagement                   |
+| Emails      | Re-Engagements      | Not sent when it is inactive                                                    |
+| Emails      | Re-Engagements      | Proper calculation of the statistics about clicked, opened, unsubscribed…       |
 | Emails      | WC Emails           | Email sent when a customer abandons his cart                                    |
 | Emails      | WC Emails           | Not sent email of Abandoned Cart if it is inactive                              |
 | Emails      | WC Emails           | Email sent when a customer makes their first purchase                           |
