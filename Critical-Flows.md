@@ -20,15 +20,15 @@ These flows will continually evolve as the plugin develops with flows updated, a
 | Emails      | Re-Engagement Email | Ensure the confirmation link tracks the last known engagement                   |
 | Emails      | Re-Engagement Email | Not sent when it is inactive                                                    |
 | Emails      | Re-Engagement Email | Proper calculation of the statistics about clicked, opened, unsubscribed…       |
-| Emails      | WooCommerce Emails  | Email sent when a customer abandons his cart                                    |
-| Emails      | WooCommerce Emails  | Not sent email of Abandoned Cart if it is inactive                              |
-| Emails      | WooCommerce Emails  | Email sent when a customer makes their first purchase                           |
-| Emails      | WooCommerce Emails  | Not sent email of First Purchase if it is inactive                              |
-| Emails      | WooCommerce Emails  | Email sent when a customer buys specific product                                |
-| Emails      | WooCommerce Emails  | Not sent email of Specific Product if it is inactive                            |
-| Emails      | WooCommerce Emails  | Email sent when buying a product in specific category                           |
-| Emails      | WooCommerce Emails  | Not sent email of Specific Category if it is inactive                           |
-| Emails      | WooCommerce Emails  | Proper calculation of clicked/opened/$ in the statistics                        |
+| Emails      | WC Emails           | Email sent when a customer abandons his cart                                    |
+| Emails      | WC Emails           | Not sent email of Abandoned Cart if it is inactive                              |
+| Emails      | WC Emails           | Email sent when a customer makes their first purchase                           |
+| Emails      | WC Emails           | Not sent email of First Purchase if it is inactive                              |
+| Emails      | WC Emails           | Email sent when a customer buys specific product                                |
+| Emails      | WC Emails           | Not sent email of Specific Product if it is inactive                            |
+| Emails      | WC Emails           | Email sent when buying a product in specific category                           |
+| Emails      | WC Emails           | Not sent email of Specific Category if it is inactive                           |
+| Emails      | WC Emails           | Proper calculation of clicked/opened/$ in the statistics                        |
 | Forms	      | Form Listing	    | Add a new form by choosing a template                                           |
 | Forms	      | Form Editor	    | Create a popup form with multiple radio buttons field                           |
 | Forms	      | Form Editor	    | Create a slide-in form with Columns block                                       |
