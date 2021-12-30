@@ -44,13 +44,16 @@ These flows will continually evolve as the plugin develops with flows updated, a
 | Emails      | WC Emails           | All emails should be sent only once                                             |
 | Emails      | WC Emails           | Not received duplicates if purchased multiple products                          |
 | Forms	      | Form Listing	    | Add a new form by choosing a template                                           |
-| Forms	      | Form Listing	    | Add a new form by choosing a template                                           |
-| Forms	      | Form Listing	    | Add a new form by choosing a template                                           |
-| Forms	      | Form Listing	    | Add a new form by choosing a template                                           |
+| Forms	      | Form Listing	    | Add a new blank form                                                            |
+| Forms	      | Form Listing	    | Move a form to the trash                                                        |
+| Forms	      | Form Listing	    | Duplicate a form                                                                |
+| Forms	      | Form Listing	    | Delete all forms from the trash                                                 |
+| Forms	      | Form Listing	    | Inactive form does not display on the front-end                                 |
 | Forms	      | Form Editor	    | Create a popup form with multiple radio buttons field                           |
 | Forms	      | Form Editor	    | Create a slide-in form with Columns block                                       |
 | Forms	      | Form Editor	    | Create a below-page form with List Selection block                              |
 | Forms	      | Form Editor	    | Create a fixed-bar form with mandatory checkbox field                           |
+| Forms	      | Form Editor	    | Form preview is working with all options on the left                            |
 | Forms	      | Front-End	    | Seeing confirmation after subscribing on same page                              |
 | Forms	      | Front-End	    | Redirecting to another page after subscribing                                   |
 | Forms	      | Front-End	    | Passing built-in captcha after subscribing                                      |
@@ -60,21 +63,52 @@ These flows will continually evolve as the plugin develops with flows updated, a
 | Subscribers | Listing	            | Subscribe through WC Checkout and ensure that subscriber is subscribed          |
 | Subscribers | Listing	            | Ensure the Manage Subscription page is in sync with the data in Edit Subscriber |
 | Subscribers | Listing	            | Ensure the Unsubscribe page unsubscribes a user from the subscribers page       |
+| Subscribers | Listing	            | Move to a trash an existing subscriber                                          |
+| Subscribers | Listing	            | Delete from the trash existing subscriber                                       |
+| Subscribers | Listing	            | Filter subscribers by statuses and lists                                        |
 | Subscribers | Edit User	    | Edit an existing subscriber                                                     |
+| Subscribers | Statistics	    | Check the statistics of the existing subscriber                                 |
+| Subscribers | Import  	    | Import subscribers via paste-box field                                          |
+| Subscribers | Import  	    | Import subscribers via uploaded file                                            |
+| Subscribers | Import  	    | Import subscribers via key from MailChimp                                       |
+| Subscribers | Export  	    | Export subscribers via CSV file                                                 |
+| Subscribers | Export  	    | Export subscribers via Excel file                                               |
 | Lists	      | Lists		    | Add a new list                                                                  |
+| Lists	      | Lists		    | Recalculate now button recalculates subs count                                  |
+| Lists	      | Lists		    | Move to the trash existing list                                                 |
+| Lists	      | Lists		    | Delete from the trash existing list                                             |
+| Lists	      | Lists		    | View subscribers of the list                                                    |
+| Lists	      | Lists		    | Duplicate a list                                                                |
 | Lists       | Edit List	    | Edit an existing list                                                           |
 | Lists	      | Segments	    | Add a new segment                                                               |
 | Lists	      | Segments	    | Edit an existing segment                                                        |
+| Lists	      | Segments	    | Move a segment to the trash                                                     |
+| Lists	      | Segments	    | Delete a segment from the trash                                                 |
+| Lists	      | Segments	    | View subscribers of the segment                                                 |
 | Lists	      | Edit Segment	    | Make a complex segment based on Any value                                       |
 | Lists	      | Edit Segment	    | Make a complex segment based on All value                                       |
 | Lists	      | Segments	    | Check the counter for subscribers in your plan                                  |
 | Settings    | Basics	            | Default sender authorized                                                       |
+| Settings    | Basics	            | Default sender unauthorized (popup)                                             |
+| Settings    | Basics	            | Subscribe in comments                                                           |
+| Settings    | Basics	            | Subscribe in registration form                                                  |
+| Settings    | Basics	            | Custom Manage Subscription page                                                 |
+| Settings    | Basics	            | Custom Unsubscribe pages                                                        |
+| Settings    | Basics	            | Custom Re-engagement page                                                       |
+| Settings    | Basics	            | New subscriber & stats notifications                                            |
+| Settings    | Basics	            | Shortcode generator                                                             |
 | Settings    | Sign-up Confirm     | Enable/Disable sign-up confirmation                                             |
 | Settings    | Sign-up Confirm	    | Email’s subject and content                                                     |
+| Settings    | Sign-up Confirm	    | Custom page for redirecting after confirming                                    |
 | Settings    | Send With…	    | MailPoet Sending Service                                                        |
+| Settings    | Send With…	    | Other sending services such as Amazon, Sendgrid…                                |
 | Settings    | WooCommerce	    | Opt-in on WC checkout to subscribe users to                                     |
+| Settings    | WooCommerce	    | Use MailPoet to customize WC emails                                             |
 | Settings    | Advanced	    | Newsletter task scheduler (corn)                                                |
 | Settings    | Advanced	    | Enable or disable open and click tracking                                       |
 | Settings    | Advanced	    | Stop sending to inactive subscribers after x time                               |
 | Settings    | Advanced	    | Protect forms against spam signups via ReCaptcha                                |
+| Settings    | Advanced	    | Roles and capabilities configured by installing a 3rd party plugin              |
+| Settings    | Advanced	    | Recalculate Subscriber Scores                                                   |
+| Settings    | Advanced	    | Reinstall from scratch                                                          |
 | Settings    | Key Activation	    | Can validate a valid activation key                                             |
