@@ -73,12 +73,12 @@ These flows will continually evolve as the plugin develops with flows updated, a
 | Subscribers | Import  	    | Import subscribers via key from MailChimp                                       |
 | Subscribers | Export  	    | Export subscribers via CSV file                                                 |
 | Subscribers | Export  	    | Export subscribers via Excel file                                               |
-| Lists	      | Lists		    | Add a new list                                                                  |
-| Lists	      | Lists		    | Recalculate now button recalculates subs count                                  |
-| Lists	      | Lists		    | Move to the trash existing list                                                 |
-| Lists	      | Lists		    | Delete from the trash existing list                                             |
-| Lists	      | Lists		    | View subscribers of the list                                                    |
-| Lists	      | Lists		    | Duplicate a list                                                                |
+| Lists	      | Listing		    | Add a new list                                                                  |
+| Lists	      | Listing		    | Recalculate now button recalculates subs count                                  |
+| Lists	      | Listing		    | Move to the trash existing list                                                 |
+| Lists	      | Listing		    | Delete from the trash existing list                                             |
+| Lists	      | Listing		    | View subscribers of the list                                                    |
+| Lists	      | Listing		    | Duplicate a list                                                                |
 | Lists       | Edit List	    | Edit an existing list                                                           |
 | Segments    | Listing 	    | Add a new segment                                                               |
 | Segments    | Edit Segment	    | Edit an existing segment                                                        |
