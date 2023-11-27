@@ -46,11 +46,11 @@ These flows will continually evolve as the plugin develops with flows updated, a
 | Subscribers | Edit User	    | Edit an existing subscriber                                                     |
 | Lists	      | Lists		    | Add a new list                                                                  |
 | Lists       | Edit List	    | Edit an existing list                                                           |
-| Lists	      | Segments	    | Add a new segment                                                               |
-| Lists	      | Segments	    | Edit an existing segment                                                        |
-| Lists	      | Edit Segment	    | Make a complex segment based on Any value                                       |
-| Lists	      | Edit Segment	    | Make a complex segment based on All value                                       |
-| Lists	      | Segments	    | Check the counter for subscribers in your plan                                  |
+| Segments    | Segments	    | Add a new segment                                                               |
+| Segments    | Segments	    | Edit an existing segment                                                        |
+| Segments    | Edit Segment	    | Make a complex segment based on Any value                                       |
+| Segments    | Edit Segment	    | Make a complex segment based on All value                                       |
+| Segments    | Segments	    | Check the counter for subscribers in your plan                                  |
 | Settings    | Basics	            | Default sender authorized                                                       |
 | Settings    | Sign-up Confirm     | Enable/Disable sign-up confirmation                                             |
 | Settings    | Sign-up Confirm	    | Email’s subject and content                                                     |
