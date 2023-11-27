@@ -80,14 +80,14 @@ These flows will continually evolve as the plugin develops with flows updated, a
 | Lists	      | Lists		    | View subscribers of the list                                                    |
 | Lists	      | Lists		    | Duplicate a list                                                                |
 | Lists       | Edit List	    | Edit an existing list                                                           |
-| Lists	      | Segments	    | Add a new segment                                                               |
-| Lists	      | Segments	    | Edit an existing segment                                                        |
-| Lists	      | Segments	    | Move a segment to the trash                                                     |
-| Lists	      | Segments	    | Delete a segment from the trash                                                 |
-| Lists	      | Segments	    | View subscribers of the segment                                                 |
-| Lists	      | Edit Segment	    | Make a complex segment based on Any value                                       |
-| Lists	      | Edit Segment	    | Make a complex segment based on All value                                       |
-| Lists	      | Segments	    | Check the counter for subscribers in your plan                                  |
+| Segments    | Listing 	    | Add a new segment                                                               |
+| Segments    | Edit Segment	    | Edit an existing segment                                                        |
+| Segments    | Listing 	    | Move a segment to the trash                                                     |
+| Segments    | Listing 	    | Delete a segment from the trash                                                 |
+| Segments    | Listing 	    | View subscribers of the segment                                                 |
+| Segments    | Edit Segment	    | Make a complex segment based on Any value                                       |
+| Segments    | Edit Segment	    | Make a complex segment based on All value                                       |
+| Segments    | Listing 	    | Check the counter for subscribers in your plan                                  |
 | Settings    | Basics	            | Default sender authorized                                                       |
 | Settings    | Basics	            | Default sender unauthorized (popup)                                             |
 | Settings    | Basics	            | Subscribe in comments                                                           |
